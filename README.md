@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Hayden Harris
 
-<!--
-**Haydenharr23/Haydenharr23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web Designer & Front-End Developer focused on creating responsive and user-friendly digital experiences.
 
-Here are some ideas to get you started:
+## Contact
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Email: haydenharr@gmail.com
+- Portfolio: https://hayden-harris.com/
+- GitHub: https://github.com/Haydenharr23
+
+## Coding Languages
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+
+## Featured Projects
+
+### Matcha Shop Website
+- Live Site: https://haydenharr23.github.io/Matcha-Shop-Website/
+- Repository: https://github.com/Haydenharr23/Matcha-Shop-Website
+
+### Dog Training Website
+- Live Site: https://haydenharr23.github.io/Dog-Training-Site/
+- Repository: https://github.com/Haydenharr23/Dog-Training-Site
+
+### Real Estate Website
+- Live Site: https://haydenharr23.github.io/Senior-Project-Real-Estate-Website/
+- Repository: https://github.com/Haydenharr23/Senior-Project-Real-Estate-Website
+
+## Current Interests
+
+- Front-End Development
+- Responsive Design
+- User Experience Design
+- Accessibility
